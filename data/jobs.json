@@ -2726,22 +2726,6 @@
     "visibility": "full"
   },
   {
-    "id": "3bf917a10eb88000",
-    "title": "Intern/ Graduate Software Engineer, NZ",
-    "company": "Partly",
-    "region": "APAC",
-    "salary": "",
-    "salaryMin": null,
-    "salaryMax": null,
-    "skills": [],
-    "seniority": "intern",
-    "ats": "ashby",
-    "verifiedAt": "2026-12-16T02:27:06.117Z",
-    "scrapedAt": "2026-03-13T08:20:08.041Z",
-    "url": "https://wagey.gg/jobs/3bf917a10eb88000-intern-graduate-software-engineer-nz-at-partly?ref=github",
-    "visibility": "full"
-  },
-  {
     "id": "d11db088a0c58de5",
     "title": "Data Domain Expert",
     "company": "Apiphany",
@@ -7552,27 +7536,6 @@
     "verifiedAt": "2026-12-16T02:24:08.289Z",
     "scrapedAt": "2026-05-30T17:44:31.072Z",
     "url": "https://wagey.gg/jobs/7c3cfc8957dad9dc-entrepreneur-in-residence-at-bjakcareer?ref=github",
-    "visibility": "full"
-  },
-  {
-    "id": "6205c11803c82920",
-    "title": "Conversational Design, Demo Engineer",
-    "company": "Cresta",
-    "region": "APAC",
-    "salary": "",
-    "salaryMin": null,
-    "salaryMax": null,
-    "skills": [
-      "Coaching",
-      "Reporting",
-      "Storytelling",
-      "Governance"
-    ],
-    "seniority": "mid",
-    "ats": "greenhouse",
-    "verifiedAt": "2026-12-16T00:37:54.194Z",
-    "scrapedAt": "2026-05-31T03:17:01.234Z",
-    "url": "https://wagey.gg/jobs/6205c11803c82920-conversational-design-demo-engineer-at-cresta?ref=github",
     "visibility": "full"
   },
   {
@@ -16359,26 +16322,6 @@
     "visibility": "full"
   },
   {
-    "id": "a177498e51d8a704",
-    "title": "Territory Account Executive - Central Region, Ohio and West Virginia",
-    "company": "Everpure",
-    "region": "APAC",
-    "salary": "$63k/year",
-    "salaryMin": 62500,
-    "salaryMax": 62500,
-    "skills": [
-      "B2B",
-      "Close",
-      "Prospecting"
-    ],
-    "seniority": null,
-    "ats": "greenhouse",
-    "verifiedAt": "2026-12-16T00:27:49.635Z",
-    "scrapedAt": "2026-10-03T03:13:06.545Z",
-    "url": "https://wagey.gg/jobs/a177498e51d8a704-territory-account-executive-central-region-ohio-and-west-virginia-at-everpure?ref=github",
-    "visibility": "full"
-  },
-  {
     "id": "03b0f6de8e0a8229",
     "title": "Data Engineering Manager (Billing Development)",
     "company": "aCommerce",
@@ -23588,26 +23531,6 @@
     "visibility": "full"
   },
   {
-    "id": "d47f2965a8c7d5c3",
-    "title": "Data Science Intern/Graduate, NZ",
-    "company": "Partly",
-    "region": "APAC",
-    "salary": "",
-    "salaryMin": null,
-    "salaryMax": null,
-    "skills": [
-      "Python",
-      "SQL",
-      "Data Quality"
-    ],
-    "seniority": "junior",
-    "ats": "ashby",
-    "verifiedAt": "2026-12-16T01:33:04.273Z",
-    "scrapedAt": "2026-10-11T08:29:19.456Z",
-    "url": "https://wagey.gg/jobs/d47f2965a8c7d5c3-data-science-intern-graduate-nz-at-partly?ref=github",
-    "visibility": "full"
-  },
-  {
     "id": "136e910e6ce3c265",
     "title": "Assistant Relationship Manager",
     "company": "OKX",
@@ -28616,35 +28539,6 @@
     "visibility": "full"
   },
   {
-    "id": "831533801c1fee03",
-    "title": "Forward Deployed Engineer, India",
-    "company": "Notion",
-    "region": "APAC",
-    "salary": "",
-    "salaryMin": null,
-    "salaryMax": null,
-    "skills": [
-      "SQL",
-      "Node.js",
-      "JavaScript",
-      "TypeScript",
-      "Python",
-      "REST",
-      "Git",
-      "Docker",
-      "Kubernetes",
-      "Documentation",
-      "Anchor",
-      "Notion"
-    ],
-    "seniority": "mid",
-    "ats": "ashby",
-    "verifiedAt": "2026-12-15T16:41:52.237Z",
-    "scrapedAt": "2026-10-22T08:26:52.284Z",
-    "url": "https://wagey.gg/jobs/831533801c1fee03-forward-deployed-engineer-india-at-notion?ref=github",
-    "visibility": "full"
-  },
-  {
     "id": "9f8344009a96ce98",
     "title": "Binance Accelerator Program - Data Scientist, Analytics",
     "company": "Binance",
@@ -29332,26 +29226,6 @@
     "verifiedAt": "2026-12-15T16:43:55.427Z",
     "scrapedAt": "2026-10-23T08:40:05.383Z",
     "url": "https://wagey.gg/jobs/37639ef1429f3a10-data-specialist-at-endpointclinical?ref=github",
-    "visibility": "full"
-  },
-  {
-    "id": "e8a7b6b78d8c2971",
-    "title": "Team Lead - Software Engineer",
-    "company": "Adyen",
-    "region": "APAC",
-    "salary": "",
-    "salaryMin": null,
-    "salaryMax": null,
-    "skills": [
-      "Coaching",
-      "Java",
-      "Adyen"
-    ],
-    "seniority": "staff",
-    "ats": "greenhouse",
-    "verifiedAt": "2026-12-15T18:58:32.577Z",
-    "scrapedAt": "2026-10-23T08:40:05.667Z",
-    "url": "https://wagey.gg/jobs/e8a7b6b78d8c2971-team-lead-software-engineer-at-adyen?ref=github",
     "visibility": "full"
   },
   {
@@ -36647,38 +36521,6 @@
     "visibility": "full"
   },
   {
-    "id": "eac317cae3233eee",
-    "title": "Procurement Specialist",
-    "company": "multiplymii",
-    "region": "APAC",
-    "salary": "",
-    "salaryMin": null,
-    "salaryMax": null,
-    "skills": [
-      "Reporting",
-      "Excel",
-      "Cost Analysis",
-      "Budget Forecasting",
-      "Vendor Management",
-      "Invoice Processing",
-      "NetSuite",
-      "SAP",
-      "Oracle",
-      "Supply Chain Management",
-      "Budget Management",
-      "Contract Negotiation",
-      "Market Research",
-      "Close",
-      "Procurement"
-    ],
-    "seniority": "senior",
-    "ats": "ashby",
-    "verifiedAt": "2026-12-15T16:50:23.301Z",
-    "scrapedAt": "2026-11-05T02:49:29.712Z",
-    "url": "https://wagey.gg/jobs/eac317cae3233eee-procurement-specialist-at-multiplymii?ref=github",
-    "visibility": "full"
-  },
-  {
     "id": "d74c77dbaf0c7b35",
     "title": "Customer Success Manager, Pro (China)",
     "company": "reacher",
@@ -40252,24 +40094,6 @@
     "visibility": "full"
   },
   {
-    "id": "15445ef6c7dd5db2",
-    "title": "Customer Success Manager",
-    "company": "TrueLayer",
-    "region": "APAC",
-    "salary": "",
-    "salaryMin": null,
-    "salaryMax": null,
-    "skills": [
-      "Customer Success"
-    ],
-    "seniority": null,
-    "ats": "ashby",
-    "verifiedAt": "2026-12-15T16:50:02.845Z",
-    "scrapedAt": "2026-11-10T14:37:38.747Z",
-    "url": "https://wagey.gg/jobs/15445ef6c7dd5db2-customer-success-manager-at-truelayer?ref=github",
-    "visibility": "full"
-  },
-  {
     "id": "c2b053957b73c76f",
     "title": "Business Development Manager - Philippines (Southeast Asia) ",
     "company": "Geotab",
@@ -41087,36 +40911,6 @@
     "verifiedAt": "2026-12-15T19:01:32.002Z",
     "scrapedAt": "2026-11-11T14:47:54.677Z",
     "url": "https://wagey.gg/jobs/2252fcce2a675ed6-country-channel-sales-manager-at-ubiquiti?ref=github",
-    "visibility": "full"
-  },
-  {
-    "id": "5ddd3795a8884c3d",
-    "title": "Global People Systems & Insights Partner",
-    "company": "Clearer",
-    "region": "APAC",
-    "salary": "",
-    "salaryMin": null,
-    "salaryMax": null,
-    "skills": [
-      "Reporting",
-      "Workday",
-      "Rippling",
-      "BambooHR",
-      "Documentation",
-      "Google Sheets",
-      "Excel",
-      "Data Analysis",
-      "SQL",
-      "E-commerce",
-      "Talent Acquisition",
-      "Lever",
-      "Governance"
-    ],
-    "seniority": "mid",
-    "ats": "lever",
-    "verifiedAt": "2026-12-15T16:52:36.167Z",
-    "scrapedAt": "2026-11-11T16:02:42.336Z",
-    "url": "https://wagey.gg/jobs/5ddd3795a8884c3d-global-people-systems-insights-partner-at-clearer?ref=github",
     "visibility": "full"
   },
   {
@@ -43339,32 +43133,6 @@
     "visibility": "full"
   },
   {
-    "id": "c9a4b4c2c0dd4d48",
-    "title": "Principal, Client Advisory",
-    "company": "TTEC Digital",
-    "region": "APAC",
-    "salary": "",
-    "salaryMin": null,
-    "salaryMax": null,
-    "skills": [
-      "Customer Success",
-      "P&L Management",
-      "Reporting",
-      "Governance",
-      "Account Management",
-      "Knowledge Transfer",
-      "CSAT",
-      "NPS",
-      "Stakeholder Management"
-    ],
-    "seniority": "principal",
-    "ats": "lever",
-    "verifiedAt": "2026-12-15T17:34:27.555Z",
-    "scrapedAt": "2026-11-16T04:59:52.171Z",
-    "url": "https://wagey.gg/jobs/c9a4b4c2c0dd4d48-principal-client-advisory-at-ttec-digital?ref=github",
-    "visibility": "full"
-  },
-  {
     "id": "8c1de92a6f9dc0ee",
     "title": "Engineering Team Lead",
     "company": "Neara",
@@ -43910,45 +43678,6 @@
     "verifiedAt": "2026-12-15T19:01:35.213Z",
     "scrapedAt": "2026-11-16T15:01:02.318Z",
     "url": "https://wagey.gg/jobs/8c51ad9df87bb818-chief-of-staff-gtm-at-tenstorrent?ref=github",
-    "visibility": "full"
-  },
-  {
-    "id": "2b6e95ad48bb4126",
-    "title": "Azure Devops Engineer",
-    "company": "ShyftLabs",
-    "region": "APAC",
-    "salary": "",
-    "salaryMin": null,
-    "salaryMax": null,
-    "skills": [
-      "Terraform",
-      "Azure DevOps",
-      "Azure",
-      "Git",
-      "Learning & Development",
-      "Milestone Tracking",
-      "GitHub",
-      "REST",
-      "Databricks",
-      "Vault",
-      "Bash",
-      "PowerShell",
-      "AWS",
-      "GCP",
-      "Python",
-      "Pipeline Management",
-      "GitHub Actions",
-      "Release Management",
-      "Kubernetes",
-      "Governance",
-      "Reporting",
-      "Full Stack"
-    ],
-    "seniority": "senior",
-    "ats": "lever",
-    "verifiedAt": "2026-12-15T16:51:24.648Z",
-    "scrapedAt": "2026-11-16T15:37:46.544Z",
-    "url": "https://wagey.gg/jobs/2b6e95ad48bb4126-azure-devops-engineer-at-shyftlabs?ref=github",
     "visibility": "full"
   },
   {
@@ -46137,27 +45866,6 @@
     "visibility": "full"
   },
   {
-    "id": "449ff6fe109c3fc2",
-    "title": "Production Artist - Branded Merchandise & Apparel",
-    "company": "Fresh Prints",
-    "region": "APAC",
-    "salary": "",
-    "salaryMin": null,
-    "salaryMax": null,
-    "skills": [
-      "Adobe Illustrator",
-      "Adobe Photoshop",
-      "Vector",
-      "Team Management"
-    ],
-    "seniority": "mid",
-    "ats": "greenhouse",
-    "verifiedAt": "2026-12-15T21:16:37.020Z",
-    "scrapedAt": "2026-11-18T20:45:31.016Z",
-    "url": "https://wagey.gg/jobs/449ff6fe109c3fc2-production-artist-branded-merchandise-apparel-at-fresh-prints?ref=github",
-    "visibility": "full"
-  },
-  {
     "id": "95a73eda63d024b2",
     "title": "Retail Account Manager, AUS/NZ",
     "company": "Whoop",
@@ -47395,38 +47103,6 @@
     "visibility": "full"
   },
   {
-    "id": "87be70f99d6a38df",
-    "title": "Platform Reliability Engineer",
-    "company": "Firmus Technologies",
-    "region": "APAC",
-    "salary": "",
-    "salaryMin": null,
-    "salaryMax": null,
-    "skills": [
-      "Linux",
-      "Team Management",
-      "Elasticsearch",
-      "Prometheus",
-      "Loki",
-      "Grafana",
-      "Go",
-      "Terraform",
-      "Ansible",
-      "Python",
-      "Kubernetes",
-      "Jira",
-      "PagerDuty",
-      "Plane",
-      "Reporting"
-    ],
-    "seniority": null,
-    "ats": "greenhouse",
-    "verifiedAt": "2026-12-15T19:03:34.526Z",
-    "scrapedAt": "2026-11-20T04:49:50.942Z",
-    "url": "https://wagey.gg/jobs/87be70f99d6a38df-platform-reliability-engineer-at-firmus-technologies?ref=github",
-    "visibility": "full"
-  },
-  {
     "id": "59db812066fb0c2c",
     "title": "Principal Engineer, AI Cloud Software",
     "company": "Firmus Technologies",
@@ -48276,30 +47952,6 @@
     "verifiedAt": "2026-12-15T17:13:28.436Z",
     "scrapedAt": "2026-11-20T16:44:48.020Z",
     "url": "https://wagey.gg/jobs/f53dfc1ce611899e-enterprise-account-executive-at-sylvera?ref=github",
-    "visibility": "full"
-  },
-  {
-    "id": "0818efc3dcb87a12",
-    "title": "Senior Director, New Business & Partnerships",
-    "company": "Reap",
-    "region": "APAC",
-    "salary": "",
-    "salaryMin": null,
-    "salaryMax": null,
-    "skills": [
-      "Mandarin",
-      "Cantonese",
-      "B2B",
-      "Enterprise Sales",
-      "Business Development",
-      "DEX",
-      "DeFi"
-    ],
-    "seniority": "director",
-    "ats": "ashby",
-    "verifiedAt": "2026-12-15T17:51:30.847Z",
-    "scrapedAt": "2026-11-20T17:25:41.644Z",
-    "url": "https://wagey.gg/jobs/0818efc3dcb87a12-senior-director-new-business-partnerships-at-reap?ref=github",
     "visibility": "full"
   },
   {
@@ -50079,31 +49731,6 @@
     "verifiedAt": "2026-12-15T17:49:26.704Z",
     "scrapedAt": "2026-11-23T17:25:40.222Z",
     "url": "https://wagey.gg/jobs/a72e5e6e363580d5-control-monitoring-testing-cmat-analyst-1-year-contractor-at-binance?ref=github",
-    "visibility": "full"
-  },
-  {
-    "id": "e31a8034766a5bd5",
-    "title": "Global Recruitment Sourcing Manager, Manila",
-    "company": "Eucalyptus",
-    "region": "APAC",
-    "salary": "",
-    "salaryMin": null,
-    "salaryMax": null,
-    "skills": [
-      "Coaching",
-      "Outreach",
-      "Prospecting",
-      "Talent Sourcing",
-      "Reporting",
-      "Ashby",
-      "CRM Management",
-      "Mentoring"
-    ],
-    "seniority": "mid",
-    "ats": "greenhouse",
-    "verifiedAt": "2026-12-15T17:50:27.103Z",
-    "scrapedAt": "2026-11-23T17:25:45.651Z",
-    "url": "https://wagey.gg/jobs/e31a8034766a5bd5-global-recruitment-sourcing-manager-manila-at-eucalyptus?ref=github",
     "visibility": "full"
   },
   {
@@ -52301,22 +51928,6 @@
     "verifiedAt": "2026-12-15T17:06:38.110Z",
     "scrapedAt": "2026-11-25T16:43:06.848Z",
     "url": "https://wagey.gg/jobs/3541152e753105c3-customer-success-manager-at-primer-io?ref=github",
-    "visibility": "full"
-  },
-  {
-    "id": "023f52beaef1d75b",
-    "title": "2027 - Internship, Data Engineering",
-    "company": "Qube Research & Technologies",
-    "region": "APAC",
-    "salary": "",
-    "salaryMin": null,
-    "salaryMax": null,
-    "skills": [],
-    "seniority": "intern",
-    "ats": "greenhouse",
-    "verifiedAt": "2026-12-15T17:06:40.316Z",
-    "scrapedAt": "2026-11-25T16:43:18.918Z",
-    "url": "https://wagey.gg/jobs/023f52beaef1d75b-2027-internship-data-engineering-at-qube-research-technologies?ref=github",
     "visibility": "full"
   },
   {
@@ -54950,30 +54561,6 @@
     "visibility": "full"
   },
   {
-    "id": "5134366d0e065c49",
-    "title": "Sales Enablement Lead",
-    "company": "AlphaSense",
-    "region": "APAC",
-    "salary": "",
-    "salaryMin": null,
-    "salaryMax": null,
-    "skills": [
-      "Salesforce",
-      "Claude",
-      "Training Development",
-      "KPI Tracking",
-      "Catalyst",
-      "Product Marketing",
-      "Sales Enablement"
-    ],
-    "seniority": "staff",
-    "ats": "greenhouse",
-    "verifiedAt": "2026-12-15T16:47:50.144Z",
-    "scrapedAt": "2026-11-27T03:23:23.382Z",
-    "url": "https://wagey.gg/jobs/5134366d0e065c49-sales-enablement-lead-at-alphasense?ref=github",
-    "visibility": "full"
-  },
-  {
     "id": "8203a2dc29c5b81e",
     "title": "Senior Marketing Manager - OKX SG",
     "company": "OKX",
@@ -55821,26 +55408,6 @@
     "verifiedAt": "2026-12-15T16:51:35.927Z",
     "scrapedAt": "2026-11-27T16:00:36.403Z",
     "url": "https://wagey.gg/jobs/0ae9eb3474bb81b6-venue-manager-freelance-at-feverup?ref=github",
-    "visibility": "full"
-  },
-  {
-    "id": "34f676d0d5f174bb",
-    "title": "Regional Sales Director - South East Asia",
-    "company": "cognition",
-    "region": "APAC",
-    "salary": "",
-    "salaryMin": null,
-    "salaryMax": null,
-    "skills": [
-      "Prospecting",
-      "Close",
-      "Procurement"
-    ],
-    "seniority": "director",
-    "ats": "ashby",
-    "verifiedAt": "2026-12-15T16:51:40.929Z",
-    "scrapedAt": "2026-11-27T16:00:44.013Z",
-    "url": "https://wagey.gg/jobs/34f676d0d5f174bb-regional-sales-director-south-east-asia-at-cognition?ref=github",
     "visibility": "full"
   },
   {
@@ -57576,31 +57143,6 @@
     "visibility": "full"
   },
   {
-    "id": "5e50e455b9ea52ca",
-    "title": "Account Manager - ASEAN (Singapore)",
-    "company": "Guardsquare",
-    "region": "APAC",
-    "salary": "$1117k/year",
-    "salaryMin": 1117206,
-    "salaryMax": 1117206,
-    "skills": [
-      "Upselling",
-      "Cross-selling",
-      "Salesforce",
-      "Account Management",
-      "B2B",
-      "Close",
-      "Procurement",
-      "Prospecting"
-    ],
-    "seniority": "mid",
-    "ats": "greenhouse",
-    "verifiedAt": "2026-12-15T18:56:35.499Z",
-    "scrapedAt": "2026-10-31T08:37:40.120Z",
-    "url": "https://wagey.gg/jobs/5e50e455b9ea52ca-account-manager-asean-singapore-at-guardsquare?ref=github",
-    "visibility": "full"
-  },
-  {
     "id": "c257f5e63ec9ab99",
     "title": "Account Executive",
     "company": "RZR Global Inc.",
@@ -57805,29 +57347,6 @@
     "visibility": "full"
   },
   {
-    "id": "5e129e04c635b2b3",
-    "title": "Senior GTM Recruiter, APJ",
-    "company": "clickhouse",
-    "region": "APAC",
-    "salary": "",
-    "salaryMin": null,
-    "salaryMax": null,
-    "skills": [
-      "Prospecting",
-      "Outreach",
-      "Enterprise Sales",
-      "Mentoring",
-      "Ashby",
-      "Close"
-    ],
-    "seniority": "senior",
-    "ats": "ashby",
-    "verifiedAt": "2026-12-15T17:51:28.283Z",
-    "scrapedAt": "2026-11-23T17:26:07.280Z",
-    "url": "https://wagey.gg/jobs/5e129e04c635b2b3-senior-gtm-recruiter-apj-at-clickhouse?ref=github",
-    "visibility": "full"
-  },
-  {
     "id": "49839e1f9852c0a3",
     "title": "Risk Analyst I, Underwriting",
     "company": "Motive",
@@ -57959,36 +57478,6 @@
     "verifiedAt": "2026-12-15T19:00:28.678Z",
     "scrapedAt": "2026-11-16T02:29:20.627Z",
     "url": "https://wagey.gg/jobs/1ce886969a15ebc8-quality-engineer-singapore-at-maybell-quantum-industries?ref=github",
-    "visibility": "full"
-  },
-  {
-    "id": "8ade1b5e386ac4bf",
-    "title": "Backend Engineer",
-    "company": "SupplyHouse.com",
-    "region": "APAC",
-    "salary": "$30k–$37k/year",
-    "salaryMin": 29550,
-    "salaryMax": 36938,
-    "skills": [
-      "Java",
-      "SQL",
-      "CSS3",
-      "Back-end",
-      "Spring Boot",
-      "HTML5",
-      "JavaScript",
-      "REST",
-      "Git",
-      "Full Stack",
-      "React",
-      "Angular",
-      "Vue.js"
-    ],
-    "seniority": "mid",
-    "ats": "greenhouse",
-    "verifiedAt": "2026-12-15T18:59:33.542Z",
-    "scrapedAt": "2026-10-21T20:56:23.250Z",
-    "url": "https://wagey.gg/jobs/8ade1b5e386ac4bf-backend-engineer-at-supplyhouse-com?ref=github",
     "visibility": "full"
   },
   {
@@ -62388,36 +61877,6 @@
     "visibility": "full"
   },
   {
-    "id": "8294607c21f83859",
-    "title": "Senior Engineer",
-    "company": "Xero",
-    "region": "APAC",
-    "salary": "",
-    "salaryMin": null,
-    "salaryMax": null,
-    "skills": [
-      "Go",
-      "Java",
-      "Python",
-      "Kotlin",
-      "TypeScript",
-      "Xero",
-      "AWS",
-      "Coaching",
-      "SQL",
-      "MLflow",
-      "PyTorch",
-      "TensorFlow",
-      "Dask"
-    ],
-    "seniority": "senior",
-    "ats": "ashby",
-    "verifiedAt": "2026-12-16T02:05:06.427Z",
-    "scrapedAt": "2026-12-02T13:48:31.564Z",
-    "url": "https://wagey.gg/jobs/8294607c21f83859-senior-engineer-at-xero?ref=github",
-    "visibility": "full"
-  },
-  {
     "id": "d1dd2377276d7995",
     "title": "Strategic Account Manager, ANZ",
     "company": "Coveo",
@@ -66023,26 +65482,6 @@
     "visibility": "full"
   },
   {
-    "id": "bf4365eac7d1940b",
-    "title": "Senior Product Designer (India)",
-    "company": "Karat",
-    "region": "APAC",
-    "salary": "",
-    "salaryMin": null,
-    "salaryMax": null,
-    "skills": [
-      "Governance",
-      "Documentation",
-      "Figma"
-    ],
-    "seniority": "senior",
-    "ats": "greenhouse",
-    "verifiedAt": "2026-12-15T16:41:08.936Z",
-    "scrapedAt": "2026-12-05T03:18:04.507Z",
-    "url": "https://wagey.gg/jobs/bf4365eac7d1940b-senior-product-designer-india-at-karat?ref=github",
-    "visibility": "full"
-  },
-  {
     "id": "a440f327c2e814e4",
     "title": "Regulatory Compliance Officer",
     "company": "Megaport",
@@ -67728,41 +67167,6 @@
     "verifiedAt": "2026-12-15T16:44:11.313Z",
     "scrapedAt": "2026-12-07T15:30:06.308Z",
     "url": "https://wagey.gg/jobs/9efd6e2d153d4916-strategic-alliance-manager-at-forter?ref=github",
-    "visibility": "full"
-  },
-  {
-    "id": "cf041b939a00fbde",
-    "title": "Sales & Executive Support Coordinator",
-    "company": "Fresh Prints",
-    "region": "APAC",
-    "salary": "",
-    "salaryMin": null,
-    "salaryMax": null,
-    "skills": [
-      "Documentation",
-      "Team Management",
-      "Learning & Development",
-      "ChatGPT",
-      "Prospecting",
-      "Salesforce",
-      "HubSpot",
-      "Shopify",
-      "Google Workspace",
-      "Asana",
-      "SEO",
-      "Ecommerce",
-      "Close",
-      "Reporting",
-      "Event Coordination",
-      "Outreach",
-      "Executive Support",
-      "Business Development"
-    ],
-    "seniority": "mid",
-    "ats": "greenhouse",
-    "verifiedAt": "2026-12-15T16:44:12.436Z",
-    "scrapedAt": "2026-12-07T15:30:08.746Z",
-    "url": "https://wagey.gg/jobs/cf041b939a00fbde-sales-executive-support-coordinator-at-fresh-prints?ref=github",
     "visibility": "full"
   },
   {
@@ -69887,9 +69291,9 @@
   {
     "id": "7f490c4377af7d0d",
     "title": "Intern, Engineering",
-    "company": null,
+    "company": "Bitpanda",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -69901,17 +69305,17 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-15T16:36:42.833Z",
     "scrapedAt": "2026-12-09T04:16:46.044Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/7f490c4377af7d0d-intern-engineering-at-bitpanda?ref=github",
+    "visibility": "full"
   },
   {
     "id": "b71490d053e2222b",
     "title": "Senior Engineer",
-    "company": null,
+    "company": "Kaluza",
     "region": "APAC",
-    "salary": null,
-    "salaryMin": null,
-    "salaryMax": null,
+    "salary": "$130k–$150k/year",
+    "salaryMin": 130000,
+    "salaryMax": 150000,
     "skills": [
       "Learning & Development"
     ],
@@ -69919,15 +69323,15 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-15T17:19:26.629Z",
     "scrapedAt": "2026-12-09T05:11:27.755Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/b71490d053e2222b-senior-engineer-at-kaluza?ref=github",
+    "visibility": "full"
   },
   {
     "id": "069690eff45b2189",
     "title": "Sales Manager",
-    "company": null,
+    "company": "Yubico Inc.",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -69937,15 +69341,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-15T17:19:27.827Z",
     "scrapedAt": "2026-12-09T05:12:31.800Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/069690eff45b2189-sales-manager-at-yubico-inc?ref=github",
+    "visibility": "full"
   },
   {
     "id": "4e2dd0c04184ca16",
     "title": "Oracle Banner DBA & Technical Architect",
-    "company": null,
+    "company": "Strata Information Group",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -69968,15 +69372,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-15T17:19:28.655Z",
     "scrapedAt": "2026-12-09T05:13:15.474Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/4e2dd0c04184ca16-oracle-banner-dba-technical-architect-at-strata-information-group?ref=github",
+    "visibility": "full"
   },
   {
     "id": "fd1472f25479995f",
     "title": "Senior Risk Product Designer, Risk",
-    "company": null,
+    "company": "OKX",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -69989,15 +69393,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-15T17:41:26.063Z",
     "scrapedAt": "2026-12-09T05:34:20.405Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/fd1472f25479995f-senior-risk-product-designer-risk-at-okx?ref=github",
+    "visibility": "full"
   },
   {
     "id": "71e1e80b11ec8465",
     "title": "Solutions Engineer, APAC",
-    "company": null,
+    "company": "Fieldguide",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70014,15 +69418,15 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-15T17:41:29.754Z",
     "scrapedAt": "2026-12-09T05:34:28.817Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/71e1e80b11ec8465-solutions-engineer-apac-at-fieldguide?ref=github",
+    "visibility": "full"
   },
   {
     "id": "6f039f9dc2a649b3",
     "title": "UK Payroll Lead",
-    "company": null,
+    "company": "dunnhumby",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70033,15 +69437,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-15T20:49:40.154Z",
     "scrapedAt": "2026-12-09T08:43:12.906Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/6f039f9dc2a649b3-uk-payroll-lead-at-dunnhumby?ref=github",
+    "visibility": "full"
   },
   {
     "id": "e2361cd78c1eca23",
     "title": "Social Media Intern",
-    "company": null,
+    "company": "Bybit",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70055,15 +69459,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-15T20:50:36.816Z",
     "scrapedAt": "2026-12-09T08:43:14.518Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/e2361cd78c1eca23-social-media-intern-at-bybit?ref=github",
+    "visibility": "full"
   },
   {
     "id": "9bbfa8d1709847cd",
     "title": "Campaign Operation Specialist - Web3",
-    "company": null,
+    "company": "Binance",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70073,15 +69477,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-15T20:50:37.018Z",
     "scrapedAt": "2026-12-09T08:43:14.563Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/9bbfa8d1709847cd-campaign-operation-specialist-web3-at-binance?ref=github",
+    "visibility": "full"
   },
   {
     "id": "f0ec203d96cdf31d",
     "title": "System Engineer, Singapore",
-    "company": null,
+    "company": "Everpure",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70102,15 +69506,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-15T20:50:37.280Z",
     "scrapedAt": "2026-12-09T08:43:16.168Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/f0ec203d96cdf31d-system-engineer-singapore-at-everpure?ref=github",
+    "visibility": "full"
   },
   {
     "id": "9cd920ae4c85f07b",
     "title": "APAC Regional Logistics & Trade Operations Manager",
-    "company": null,
+    "company": "Tenstorrent",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70125,15 +69529,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-15T20:50:36.522Z",
     "scrapedAt": "2026-12-09T08:43:17.024Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/9cd920ae4c85f07b-apac-regional-logistics-trade-operations-manager-at-tenstorrent?ref=github",
+    "visibility": "full"
   },
   {
     "id": "5093c25432a6ab1a",
     "title": "Manager, Enterprise Strategy & GTM, CN",
-    "company": null,
+    "company": "Airwallex",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70146,17 +69550,17 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-15T20:50:39.431Z",
     "scrapedAt": "2026-12-09T08:43:17.753Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/5093c25432a6ab1a-manager-enterprise-strategy-gtm-cn-at-airwallex?ref=github",
+    "visibility": "full"
   },
   {
     "id": "83d57529c05c906b",
     "title": "Account Executive",
-    "company": null,
+    "company": "Cohere",
     "region": "APAC",
-    "salary": null,
-    "salaryMin": null,
-    "salaryMax": null,
+    "salary": "$19k/year",
+    "salaryMin": 18720,
+    "salaryMax": 18720,
     "skills": [
       "B2B",
       "Prospecting",
@@ -70168,15 +69572,15 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-15T20:50:39.309Z",
     "scrapedAt": "2026-12-09T08:43:18.466Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/83d57529c05c906b-account-executive-at-cohere?ref=github",
+    "visibility": "full"
   },
   {
     "id": "51bc62cf759ceaed",
     "title": "Applied AI Engineer Intern SG",
-    "company": null,
+    "company": "Plaud",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70186,15 +69590,15 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-15T20:50:38.290Z",
     "scrapedAt": "2026-12-09T08:43:18.539Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/51bc62cf759ceaed-applied-ai-engineer-intern-sg-at-plaud?ref=github",
+    "visibility": "full"
   },
   {
     "id": "24ac1d17202ba038",
     "title": "People Operations Advisor",
-    "company": null,
+    "company": "magiceden",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70207,15 +69611,15 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-15T20:50:39.070Z",
     "scrapedAt": "2026-12-09T08:43:19.301Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/24ac1d17202ba038-people-operations-advisor-at-magiceden?ref=github",
+    "visibility": "full"
   },
   {
     "id": "8447925f34a8803a",
     "title": "Manager,Engineering",
-    "company": null,
+    "company": "menlosecurity",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70234,15 +69638,15 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-15T20:50:38.622Z",
     "scrapedAt": "2026-12-09T08:43:19.304Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/8447925f34a8803a-manager-engineering-at-menlosecurity?ref=github",
+    "visibility": "full"
   },
   {
     "id": "a6661913920be34b",
     "title": "Senior Solution Engineer – Public Sector",
-    "company": null,
+    "company": "snowflake",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70270,15 +69674,15 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-15T20:50:40.601Z",
     "scrapedAt": "2026-12-09T08:43:19.387Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/a6661913920be34b-senior-solution-engineer-public-sector-at-snowflake?ref=github",
+    "visibility": "full"
   },
   {
     "id": "11025032f24312ac",
     "title": "Service Reliability Engineer Consultant",
-    "company": null,
+    "company": "thoughtworks",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70308,15 +69712,15 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-15T20:50:39.438Z",
     "scrapedAt": "2026-12-09T08:43:20.532Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/11025032f24312ac-service-reliability-engineer-consultant-at-thoughtworks?ref=github",
+    "visibility": "full"
   },
   {
     "id": "03796af0f4d29aa8",
     "title": "Service Reliability Engineer Senior",
-    "company": null,
+    "company": "thoughtworks",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70346,17 +69750,17 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-15T20:50:39.633Z",
     "scrapedAt": "2026-12-09T08:43:21.325Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/03796af0f4d29aa8-service-reliability-engineer-senior-at-thoughtworks?ref=github",
+    "visibility": "full"
   },
   {
     "id": "e184e25d89697660",
     "title": "Security Operations Analyst",
-    "company": null,
+    "company": "Huntress Labs",
     "region": "APAC",
-    "salary": null,
-    "salaryMin": null,
-    "salaryMax": null,
+    "salary": "$110k–$140k/year",
+    "salaryMin": 110000,
+    "salaryMax": 140000,
     "skills": [
       "macOS",
       "Linux",
@@ -70373,15 +69777,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-15T21:43:37.195Z",
     "scrapedAt": "2026-12-09T09:37:23.210Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/e184e25d89697660-security-operations-analyst-at-huntress-labs?ref=github",
+    "visibility": "full"
   },
   {
     "id": "d5dbaab0e7b5f7bb",
     "title": "Customer Success Manager",
-    "company": null,
+    "company": "Coursera",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70395,15 +69799,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-15T22:04:52.491Z",
     "scrapedAt": "2026-12-09T09:57:43.133Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/d5dbaab0e7b5f7bb-customer-success-manager-at-coursera?ref=github",
+    "visibility": "full"
   },
   {
     "id": "a74aa70b1b0fefb5",
     "title": "DataOps / MLOps Engineer II",
-    "company": null,
+    "company": "Sigmoid",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70417,15 +69821,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-15T23:07:47.125Z",
     "scrapedAt": "2026-12-09T11:00:57.328Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/a74aa70b1b0fefb5-dataops-mlops-engineer-ii-at-sigmoid?ref=github",
+    "visibility": "full"
   },
   {
     "id": "ea47488f271e252d",
     "title": "DataOps Engineer II",
-    "company": null,
+    "company": "Sigmoid",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70439,15 +69843,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-15T23:07:47.015Z",
     "scrapedAt": "2026-12-09T11:01:00.125Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/ea47488f271e252d-dataops-engineer-ii-at-sigmoid?ref=github",
+    "visibility": "full"
   },
   {
     "id": "f44f7077ca2adc65",
     "title": "Director",
-    "company": null,
+    "company": "Valtech",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70461,15 +69865,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-15T23:25:58.087Z",
     "scrapedAt": "2026-12-09T11:17:14.380Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/f44f7077ca2adc65-director-at-valtech?ref=github",
+    "visibility": "full"
   },
   {
     "id": "99df769f4b966683",
     "title": "Senior AI/ML Ops Engineer I(Hybrid Bangalore India)",
-    "company": null,
+    "company": "Smartsheet",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70491,15 +69895,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-15T23:36:46.866Z",
     "scrapedAt": "2026-12-09T11:27:48.437Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/99df769f4b966683-senior-ai-ml-ops-engineer-i-hybrid-bangalore-india-at-smartsheet?ref=github",
+    "visibility": "full"
   },
   {
     "id": "30dbf4a2217d9221",
     "title": "Sr. Staff/Principal Engineer",
-    "company": null,
+    "company": "Upscale, Inc.",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70547,17 +69951,17 @@
     "ats": "lever",
     "verifiedAt": "2026-12-15T23:36:56.798Z",
     "scrapedAt": "2026-12-09T11:27:56.136Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/30dbf4a2217d9221-sr-staff-principal-engineer-at-upscale-inc?ref=github",
+    "visibility": "full"
   },
   {
     "id": "98169c01efa320d1",
     "title": "Software Engineer",
-    "company": null,
+    "company": "Kaluza",
     "region": "APAC",
-    "salary": null,
-    "salaryMin": null,
-    "salaryMax": null,
+    "salary": "$100k–$120k/year",
+    "salaryMin": 100000,
+    "salaryMax": 120000,
     "skills": [
       "Learning & Development"
     ],
@@ -70565,15 +69969,15 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-15T23:36:58.177Z",
     "scrapedAt": "2026-12-09T11:28:01.425Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/98169c01efa320d1-software-engineer-at-kaluza?ref=github",
+    "visibility": "full"
   },
   {
     "id": "86495db8d65892d1",
     "title": "Quality Engineer",
-    "company": null,
+    "company": "aCommerce",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70592,15 +69996,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-15T23:57:49.706Z",
     "scrapedAt": "2026-12-09T11:51:23.916Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/86495db8d65892d1-quality-engineer-at-acommerce?ref=github",
+    "visibility": "full"
   },
   {
     "id": "c17b5778d06f3a29",
     "title": "Junior Marketing Assistant",
-    "company": null,
+    "company": "Ahrefs",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70612,15 +70016,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-15T23:57:49.745Z",
     "scrapedAt": "2026-12-09T11:51:25.501Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/c17b5778d06f3a29-junior-marketing-assistant-at-ahrefs?ref=github",
+    "visibility": "full"
   },
   {
     "id": "2e9369faf6c568bc",
     "title": " Salesforce Developer (Bangkok based, relocation provided)",
-    "company": null,
+    "company": "Agoda",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70639,15 +70043,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-15T23:58:46.076Z",
     "scrapedAt": "2026-12-09T11:51:25.981Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/2e9369faf6c568bc-salesforce-developer-bangkok-based-relocation-provided-at-agoda?ref=github",
+    "visibility": "full"
   },
   {
     "id": "90ca693a8bc5e6bb",
     "title": "Channel Account Manager - Singapore",
-    "company": null,
+    "company": "NinjaOne",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70666,15 +70070,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-15T23:59:47.013Z",
     "scrapedAt": "2026-12-09T11:51:32.197Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/90ca693a8bc5e6bb-channel-account-manager-singapore-at-ninjaone?ref=github",
+    "visibility": "full"
   },
   {
     "id": "dbaad899b20bcbc4",
     "title": "Talent Acquisition Partner, Tech (SG) ",
-    "company": null,
+    "company": "Airwallex",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70684,15 +70088,15 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-15T23:59:47.823Z",
     "scrapedAt": "2026-12-09T11:51:36.026Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/dbaad899b20bcbc4-talent-acquisition-partner-tech-sg-at-airwallex?ref=github",
+    "visibility": "full"
   },
   {
     "id": "25b167bd6317ab5d",
     "title": "Product Expert",
-    "company": null,
+    "company": "sparta-commodities",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70706,15 +70110,15 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-15T23:59:48.946Z",
     "scrapedAt": "2026-12-09T11:51:40.450Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/25b167bd6317ab5d-product-expert-at-sparta-commodities?ref=github",
+    "visibility": "full"
   },
   {
     "id": "f93e1dc226fcda61",
     "title": "Technology Advisory - Engagement Lead",
-    "company": null,
+    "company": "thoughtworks",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70726,15 +70130,15 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-15T23:59:49.383Z",
     "scrapedAt": "2026-12-09T11:51:41.621Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/f93e1dc226fcda61-technology-advisory-engagement-lead-at-thoughtworks?ref=github",
+    "visibility": "full"
   },
   {
     "id": "1ce5b6c5fa0663b1",
     "title": "Law Enforcement Engagement Regional Lead, APAC",
-    "company": null,
+    "company": "Airbnb",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70751,17 +70155,17 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-16T02:51:59.522Z",
     "scrapedAt": "2026-12-09T14:45:27.312Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/1ce5b6c5fa0663b1-law-enforcement-engagement-regional-lead-apac-at-airbnb?ref=github",
+    "visibility": "full"
   },
   {
     "id": "b980aef272ffc2e7",
     "title": "Senior Manager, Strategy & Operations",
-    "company": null,
+    "company": "Unknown",
     "region": "APAC",
-    "salary": null,
-    "salaryMin": null,
-    "salaryMax": null,
+    "salary": "$373–$436/year",
+    "salaryMin": 373,
+    "salaryMax": 436,
     "skills": [
       "Claude",
       "Cursor"
@@ -70770,15 +70174,15 @@
     "ats": "lever",
     "verifiedAt": "2026-12-16T02:52:01.714Z",
     "scrapedAt": "2026-12-09T14:45:32.389Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/b980aef272ffc2e7-senior-manager-strategy-operations-at-unknown?ref=github",
+    "visibility": "full"
   },
   {
     "id": "57e6273ab93cf407",
     "title": "Business Development Manager (Junior to Mid-Level) – Hong Kong",
-    "company": null,
+    "company": "CertiK",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70798,15 +70202,15 @@
     "ats": "lever",
     "verifiedAt": "2026-12-16T02:52:04.825Z",
     "scrapedAt": "2026-12-09T14:45:38.153Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/57e6273ab93cf407-business-development-manager-junior-to-mid-level-hong-kong-at-certik?ref=github",
+    "visibility": "full"
   },
   {
     "id": "92dbe8f1f5c32ce4",
     "title": "Software Engineer, Intern",
-    "company": null,
+    "company": "Wayground (formerly Quizizz)",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70816,15 +70220,15 @@
     "ats": "lever",
     "verifiedAt": "2026-12-16T02:53:58.604Z",
     "scrapedAt": "2026-12-09T14:46:48.038Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/92dbe8f1f5c32ce4-software-engineer-intern-at-wayground-formerly-quizizz?ref=github",
+    "visibility": "full"
   },
   {
     "id": "4b576177314508dd",
     "title": "Business Development Representative",
-    "company": null,
+    "company": "Atlan",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70836,15 +70240,15 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-16T02:53:00.576Z",
     "scrapedAt": "2026-12-09T14:47:08.502Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/4b576177314508dd-business-development-representative-at-atlan?ref=github",
+    "visibility": "full"
   },
   {
     "id": "7b16f2e69ce9f4d9",
     "title": "Talent Acquisition Partner",
-    "company": null,
+    "company": "AlphaSense India",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70865,15 +70269,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-16T03:06:11.120Z",
     "scrapedAt": "2026-12-09T15:00:47.407Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/7b16f2e69ce9f4d9-talent-acquisition-partner-at-alphasense-india?ref=github",
+    "visibility": "full"
   },
   {
     "id": "97e19498248510f0",
     "title": "Engineering Specialist - Next Generation Talent Program, Singapore",
-    "company": null,
+    "company": "AirTrunk",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70883,15 +70287,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-16T03:06:11.456Z",
     "scrapedAt": "2026-12-09T15:00:49.123Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/97e19498248510f0-engineering-specialist-next-generation-talent-program-singapore-at-airtrunk?ref=github",
+    "visibility": "full"
   },
   {
     "id": "60ba5807e3fe0ee7",
     "title": "Manager, Field Services - APJ",
-    "company": null,
+    "company": "Element Biosciences",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70909,15 +70313,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-16T03:06:58.866Z",
     "scrapedAt": "2026-12-09T15:00:55.765Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/60ba5807e3fe0ee7-manager-field-services-apj-at-element-biosciences?ref=github",
+    "visibility": "full"
   },
   {
     "id": "b10d487a601c5c45",
     "title": "Mobile Engineer (APAC)",
-    "company": null,
+    "company": "Remote People",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70941,15 +70345,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-16T03:07:08.055Z",
     "scrapedAt": "2026-12-09T15:01:07.845Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/b10d487a601c5c45-mobile-engineer-apac-at-remote-people?ref=github",
+    "visibility": "full"
   },
   {
     "id": "e9aa503c250c03e7",
     "title": "Senior Site Reliability Engineer- (APJ-Remote)",
-    "company": null,
+    "company": "clickhouse",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70971,15 +70375,15 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-16T03:08:05.203Z",
     "scrapedAt": "2026-12-09T15:01:13.254Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/e9aa503c250c03e7-senior-site-reliability-engineer-apj-remote-at-clickhouse?ref=github",
+    "visibility": "full"
   },
   {
     "id": "fe0ac3b5c06f8a6f",
     "title": "Customer Success Representative",
-    "company": null,
+    "company": "partsbase",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -70992,15 +70396,15 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-16T03:08:05.533Z",
     "scrapedAt": "2026-12-09T15:01:15.961Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/fe0ac3b5c06f8a6f-customer-success-representative-at-partsbase?ref=github",
+    "visibility": "full"
   },
   {
     "id": "d7e46b9930553c05",
     "title": "Lead Product Manager",
-    "company": null,
+    "company": "Eucalyptus",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -71013,15 +70417,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-15T17:49:26.075Z",
     "scrapedAt": "2026-12-09T17:42:26.732Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/d7e46b9930553c05-lead-product-manager-at-eucalyptus?ref=github",
+    "visibility": "full"
   },
   {
     "id": "8748698d4b8fb105",
     "title": "Director, Enterprise Risk",
-    "company": null,
+    "company": "Airwallex",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -71038,15 +70442,15 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-15T17:50:27.253Z",
     "scrapedAt": "2026-12-09T17:43:35.982Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/8748698d4b8fb105-director-enterprise-risk-at-airwallex?ref=github",
+    "visibility": "full"
   },
   {
     "id": "cb39df153b474284",
     "title": "Head of Performance Marketing",
-    "company": null,
+    "company": "Blockchain.com",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -71060,15 +70464,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-15T18:18:28.228Z",
     "scrapedAt": "2026-12-09T18:11:33.654Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/cb39df153b474284-head-of-performance-marketing-at-blockchain-com?ref=github",
+    "visibility": "full"
   },
   {
     "id": "c63035180039ed5a",
     "title": "Business Systems Analyst III",
-    "company": null,
+    "company": "Cision",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -71087,15 +70491,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-15T18:18:30.418Z",
     "scrapedAt": "2026-12-09T18:11:35.661Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/c63035180039ed5a-business-systems-analyst-iii-at-cision?ref=github",
+    "visibility": "full"
   },
   {
     "id": "c40df4426b3ed75d",
     "title": "Business Development Representative - Bangkok",
-    "company": null,
+    "company": "ClassPass",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -71111,15 +70515,15 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-15T18:19:29.444Z",
     "scrapedAt": "2026-12-09T18:12:04.295Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/c40df4426b3ed75d-business-development-representative-bangkok-at-classpass?ref=github",
+    "visibility": "full"
   },
   {
     "id": "3f7a5710dfd6caf2",
     "title": "Account Manager - Bangkok",
-    "company": null,
+    "company": "ClassPass",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -71133,15 +70537,15 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-15T18:19:29.644Z",
     "scrapedAt": "2026-12-09T18:12:05.332Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/3f7a5710dfd6caf2-account-manager-bangkok-at-classpass?ref=github",
+    "visibility": "full"
   },
   {
     "id": "190365d8189404ad",
     "title": "Sr. Business Development Representative - Bangkok",
-    "company": null,
+    "company": "ClassPass",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -71157,15 +70561,15 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-15T18:19:29.594Z",
     "scrapedAt": "2026-12-09T18:12:05.694Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/190365d8189404ad-sr-business-development-representative-bangkok-at-classpass?ref=github",
+    "visibility": "full"
   },
   {
     "id": "dc7d9f9788df568a",
     "title": "Corporate Sales Development Representative",
-    "company": null,
+    "company": "ClassPass",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -71179,15 +70583,15 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-15T18:19:29.911Z",
     "scrapedAt": "2026-12-09T18:12:06.212Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/dc7d9f9788df568a-corporate-sales-development-representative-at-classpass?ref=github",
+    "visibility": "full"
   },
   {
     "id": "6f014555f1bb6724",
     "title": "Customer Support Engineer",
-    "company": null,
+    "company": "sparta-commodities",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -71202,8 +70606,8 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-15T18:19:36.116Z",
     "scrapedAt": "2026-12-09T18:12:19.463Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/6f014555f1bb6724-customer-support-engineer-at-sparta-commodities?ref=github",
+    "visibility": "full"
   },
   {
     "id": "f386dfa0deb250b3",
@@ -74705,9 +74109,9 @@
   {
     "id": "4f366948569fa80d",
     "title": "Hardware Product Marketing Manager Lead",
-    "company": "Plaud",
+    "company": null,
     "region": "APAC",
-    "salary": "",
+    "salary": null,
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -74723,15 +74127,15 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-16T02:20:58.992Z",
     "scrapedAt": "2026-12-14T02:18:18.961Z",
-    "url": "https://wagey.gg/jobs/4f366948569fa80d-hardware-product-marketing-manager-lead-at-plaud?ref=github",
-    "visibility": "full"
+    "url": null,
+    "visibility": "teaser"
   },
   {
     "id": "f1345dc3cc0fbff2",
     "title": "Talent Acquisition Specialist",
-    "company": "SimplifyNext",
+    "company": null,
     "region": "APAC",
-    "salary": "",
+    "salary": null,
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -74743,15 +74147,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-16T02:20:58.884Z",
     "scrapedAt": "2026-12-14T02:18:19.985Z",
-    "url": "https://wagey.gg/jobs/f1345dc3cc0fbff2-talent-acquisition-specialist-at-simplifynext?ref=github",
-    "visibility": "full"
+    "url": null,
+    "visibility": "teaser"
   },
   {
     "id": "daadf80b58d032a2",
     "title": "Senior Android Engineer , Devices",
-    "company": "Motive",
+    "company": null,
     "region": "APAC",
-    "salary": "",
+    "salary": null,
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -74763,8 +74167,8 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-15T16:03:40.225Z",
     "scrapedAt": "2026-12-14T04:02:02.214Z",
-    "url": "https://wagey.gg/jobs/daadf80b58d032a2-senior-android-engineer-devices-at-motive?ref=github",
-    "visibility": "full"
+    "url": null,
+    "visibility": "teaser"
   },
   {
     "id": "6eae9f8704328ba5",
@@ -75662,9 +75066,9 @@
   {
     "id": "5ce0c31ee579d0f7",
     "title": "Lead Cloud Security Engineer",
-    "company": null,
+    "company": "3Cloud",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -75681,15 +75085,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-15T18:10:30.991Z",
     "scrapedAt": "2026-12-14T18:09:31.204Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/5ce0c31ee579d0f7-lead-cloud-security-engineer-at-3cloud?ref=github",
+    "visibility": "full"
   },
   {
     "id": "d04bb0ad55259bda",
     "title": "Enterprise Account Executive, Corporate - Korean Speaker",
-    "company": null,
+    "company": "AlphaSense",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -75703,15 +75107,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-15T18:10:31.307Z",
     "scrapedAt": "2026-12-14T18:09:32.878Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/d04bb0ad55259bda-enterprise-account-executive-corporate-korean-speaker-at-alphasense?ref=github",
+    "visibility": "full"
   },
   {
     "id": "4b1974b279df0425",
     "title": "Enterprise Account Executive (Japanese Speaker)",
-    "company": null,
+    "company": "AlphaSense",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -75725,15 +75129,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-15T18:10:31.313Z",
     "scrapedAt": "2026-12-14T18:09:33.386Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/4b1974b279df0425-enterprise-account-executive-japanese-speaker-at-alphasense?ref=github",
+    "visibility": "full"
   },
   {
     "id": "b8f1be9565dd0f03",
     "title": "Strategic Account Executive, Corporate",
-    "company": null,
+    "company": "AlphaSense",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -75751,15 +75155,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-15T18:10:31.648Z",
     "scrapedAt": "2026-12-14T18:09:34.157Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/b8f1be9565dd0f03-strategic-account-executive-corporate-at-alphasense?ref=github",
+    "visibility": "full"
   },
   {
     "id": "8b033e8a9fc15640",
     "title": "CFD Product Manager",
-    "company": null,
+    "company": "Bybit",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -75770,15 +75174,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-15T18:10:32.226Z",
     "scrapedAt": "2026-12-14T18:09:36.456Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/8b033e8a9fc15640-cfd-product-manager-at-bybit?ref=github",
+    "visibility": "full"
   },
   {
     "id": "07fd60c3589da316",
     "title": "Head of Growth Programme",
-    "company": null,
+    "company": "Bybit",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -75792,15 +75196,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-15T18:10:31.939Z",
     "scrapedAt": "2026-12-14T18:09:36.898Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/07fd60c3589da316-head-of-growth-programme-at-bybit?ref=github",
+    "visibility": "full"
   },
   {
     "id": "e768c5f967c33179",
     "title": "Head of Product Governance & Localization",
-    "company": null,
+    "company": "Bybit",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -75812,33 +75216,15 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-15T18:10:32.614Z",
     "scrapedAt": "2026-12-14T18:09:36.996Z",
-    "url": null,
-    "visibility": "teaser"
-  },
-  {
-    "id": "d12aa73e3673845a",
-    "title": "Director - Defense & Intelligence (APJ)",
-    "company": null,
-    "region": "APAC",
-    "salary": null,
-    "salaryMin": null,
-    "salaryMax": null,
-    "skills": [
-      "Performance Management"
-    ],
-    "seniority": "director",
-    "ats": "greenhouse",
-    "verifiedAt": "2026-12-15T18:11:26.422Z",
-    "scrapedAt": "2026-12-14T18:09:53.364Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/e768c5f967c33179-head-of-product-governance-localization-at-bybit?ref=github",
+    "visibility": "full"
   },
   {
     "id": "315d642deb2b95d6",
     "title": "Forward Deployed Infrastructure Engineer - Remote",
-    "company": null,
+    "company": "onebrief",
     "region": "APAC",
-    "salary": null,
+    "salary": "",
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -75866,8 +75252,8 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-15T18:11:35.970Z",
     "scrapedAt": "2026-12-14T18:10:21.108Z",
-    "url": null,
-    "visibility": "teaser"
+    "url": "https://wagey.gg/jobs/315d642deb2b95d6-forward-deployed-infrastructure-engineer-remote-at-onebrief?ref=github",
+    "visibility": "full"
   },
   {
     "id": "ebbc79b9b8fc8c92",
@@ -77767,9 +77153,9 @@
   {
     "id": "8d128553e3e59f58",
     "title": "Accounts Payable (AP) Analyst",
-    "company": "Ouster",
+    "company": null,
     "region": "APAC",
-    "salary": "",
+    "salary": null,
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -77789,8 +77175,8 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-16T01:55:53.263Z",
     "scrapedAt": "2026-12-16T01:55:50.404Z",
-    "url": "https://wagey.gg/jobs/8d128553e3e59f58-accounts-payable-ap-analyst-at-ouster?ref=github",
-    "visibility": "full"
+    "url": null,
+    "visibility": "teaser"
   },
   {
     "id": "a64a55292dc565a9",
@@ -77820,9 +77206,9 @@
   {
     "id": "615b95105e370fe1",
     "title": "Travel & Expense (T&E) Analyst",
-    "company": "Ouster",
+    "company": null,
     "region": "APAC",
-    "salary": "",
+    "salary": null,
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -77842,15 +77228,15 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-16T01:55:53.639Z",
     "scrapedAt": "2026-12-16T01:55:50.483Z",
-    "url": "https://wagey.gg/jobs/615b95105e370fe1-travel-expense-t-e-analyst-at-ouster?ref=github",
-    "visibility": "full"
+    "url": null,
+    "visibility": "teaser"
   },
   {
     "id": "a2e949bb103d81cf",
     "title": "Regional Vice President of Sales (ASEAN)",
-    "company": "cognition",
+    "company": null,
     "region": "APAC",
-    "salary": "",
+    "salary": null,
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -77865,17 +77251,17 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-16T01:56:06.383Z",
     "scrapedAt": "2026-12-16T01:56:04.069Z",
-    "url": "https://wagey.gg/jobs/a2e949bb103d81cf-regional-vice-president-of-sales-asean-at-cognition?ref=github",
-    "visibility": "full"
+    "url": null,
+    "visibility": "teaser"
   },
   {
     "id": "68f6d3fb8f0eac1d",
     "title": "Regional Sales Director, Enterprise (ASEAN)",
-    "company": "cognition",
+    "company": null,
     "region": "APAC",
-    "salary": "$500k/year",
-    "salaryMin": 500000,
-    "salaryMax": 500000,
+    "salary": null,
+    "salaryMin": null,
+    "salaryMax": null,
     "skills": [
       "Coaching",
       "Prospecting",
@@ -77894,15 +77280,15 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-16T01:56:07.613Z",
     "scrapedAt": "2026-12-16T01:56:04.680Z",
-    "url": "https://wagey.gg/jobs/68f6d3fb8f0eac1d-regional-sales-director-enterprise-asean-at-cognition?ref=github",
-    "visibility": "full"
+    "url": null,
+    "visibility": "teaser"
   },
   {
     "id": "a9605647c00a357e",
     "title": "Partner Director - APAC",
-    "company": "cognition",
+    "company": null,
     "region": "APAC",
-    "salary": "",
+    "salary": null,
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -77914,15 +77300,15 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-16T01:56:06.863Z",
     "scrapedAt": "2026-12-16T01:56:04.998Z",
-    "url": "https://wagey.gg/jobs/a9605647c00a357e-partner-director-apac-at-cognition?ref=github",
-    "visibility": "full"
+    "url": null,
+    "visibility": "teaser"
   },
   {
     "id": "3d887d66595603b7",
     "title": "Partner Lead - APAC",
-    "company": "cognition",
+    "company": null,
     "region": "APAC",
-    "salary": "",
+    "salary": null,
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -77933,15 +77319,15 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-16T01:56:06.880Z",
     "scrapedAt": "2026-12-16T01:56:05.897Z",
-    "url": "https://wagey.gg/jobs/3d887d66595603b7-partner-lead-apac-at-cognition?ref=github",
-    "visibility": "full"
+    "url": null,
+    "visibility": "teaser"
   },
   {
     "id": "2e0a4c90992764bb",
     "title": "Member of Technical Staff (AI Engineering) - Singapore",
-    "company": "krew",
+    "company": null,
     "region": "APAC",
-    "salary": "",
+    "salary": null,
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -77953,15 +77339,15 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-16T01:56:08.009Z",
     "scrapedAt": "2026-12-16T01:56:06.471Z",
-    "url": "https://wagey.gg/jobs/2e0a4c90992764bb-member-of-technical-staff-ai-engineering-singapore-at-krew?ref=github",
-    "visibility": "full"
+    "url": null,
+    "visibility": "teaser"
   },
   {
     "id": "9c328e363e72f449",
     "title": "Member of Technical Staff (Full Stack Engineer) - South Africa",
-    "company": "krew",
+    "company": null,
     "region": "APAC",
-    "salary": "",
+    "salary": null,
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -77976,15 +77362,15 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-16T01:56:09.636Z",
     "scrapedAt": "2026-12-16T01:56:06.678Z",
-    "url": "https://wagey.gg/jobs/9c328e363e72f449-member-of-technical-staff-full-stack-engineer-south-africa-at-krew?ref=github",
-    "visibility": "full"
+    "url": null,
+    "visibility": "teaser"
   },
   {
     "id": "c62cf80f63a9a7b9",
     "title": "Member of Technical Staff (Full Stack Engineer) - Singapore",
-    "company": "krew",
+    "company": null,
     "region": "APAC",
-    "salary": "",
+    "salary": null,
     "salaryMin": null,
     "salaryMax": null,
     "skills": [
@@ -77999,17 +77385,17 @@
     "ats": "ashby",
     "verifiedAt": "2026-12-16T01:56:10.244Z",
     "scrapedAt": "2026-12-16T01:56:07.581Z",
-    "url": "https://wagey.gg/jobs/c62cf80f63a9a7b9-member-of-technical-staff-full-stack-engineer-singapore-at-krew?ref=github",
-    "visibility": "full"
+    "url": null,
+    "visibility": "teaser"
   },
   {
     "id": "05b8dbca81576182",
     "title": "Enterprise Services Manager, Professional Services Sales (Southeast Asia / China)",
-    "company": "Stripe",
+    "company": null,
     "region": "APAC",
-    "salary": "$194k–$291k/year",
-    "salaryMin": 193712,
-    "salaryMax": 290568,
+    "salary": null,
+    "salaryMin": null,
+    "salaryMax": null,
     "skills": [
       "Mandarin",
       "Prospecting",
@@ -78020,7 +77406,790 @@
     "ats": "greenhouse",
     "verifiedAt": "2026-12-16T02:15:34.267Z",
     "scrapedAt": "2026-12-16T02:15:33.259Z",
-    "url": "https://wagey.gg/jobs/05b8dbca81576182-enterprise-services-manager-professional-services-sales-southeast-asia-china-at-?ref=github",
+    "url": null,
+    "visibility": "teaser"
+  },
+  {
+    "id": "a75dcdc19c63fec3",
+    "title": "KOC BD & Operations Specialist- APAC",
+    "company": null,
+    "region": "APAC",
+    "salary": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [
+      "Mandarin",
+      "Product Marketing",
+      "Reporting",
+      "Content Creation",
+      "Square",
+      "Close",
+      "Business Development",
+      "Outreach"
+    ],
+    "seniority": "mid",
+    "ats": "greenhouse",
+    "verifiedAt": "2026-12-16T05:05:47.987Z",
+    "scrapedAt": "2026-12-16T05:05:45.648Z",
+    "url": null,
+    "visibility": "teaser"
+  },
+  {
+    "id": "cb8dc328a84e4123",
+    "title": "Strategic Channel Manager | Asia Coverage | Singapore Based",
+    "company": null,
+    "region": "APAC",
+    "salary": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [
+      "Partnership Development",
+      "Grafana"
+    ],
+    "seniority": "senior",
+    "ats": "greenhouse",
+    "verifiedAt": "2026-12-16T05:05:47.335Z",
+    "scrapedAt": "2026-12-16T05:05:46.380Z",
+    "url": null,
+    "visibility": "teaser"
+  },
+  {
+    "id": "d1fc747ab6bb3f53",
+    "title": "Solutions Architect Lead, Japan",
+    "company": null,
+    "region": "APAC",
+    "salary": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [
+      "Coaching",
+      "Vercel",
+      "JavaScript",
+      "Node.js",
+      "React",
+      "Next.js",
+      "Customer Success"
+    ],
+    "seniority": "principal",
+    "ats": "greenhouse",
+    "verifiedAt": "2026-12-16T05:05:50.014Z",
+    "scrapedAt": "2026-12-16T05:05:47.334Z",
+    "url": null,
+    "visibility": "teaser"
+  },
+  {
+    "id": "1bb023ca498aaf4d",
+    "title": "Systems Analyst Intern – Performance Analytics",
+    "company": null,
+    "region": "APAC",
+    "salary": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [
+      "SQL",
+      "Reporting",
+      "Pandas",
+      "Data Visualization",
+      "Data Analysis",
+      "Documentation"
+    ],
+    "seniority": "intern",
+    "ats": "ashby",
+    "verifiedAt": "2026-12-16T05:05:49.960Z",
+    "scrapedAt": "2026-12-16T05:05:47.376Z",
+    "url": null,
+    "visibility": "teaser"
+  },
+  {
+    "id": "11d7560ebfb3dc47",
+    "title": "Software Engineer I  - React ",
+    "company": null,
+    "region": "APAC",
+    "salary": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [
+      "React",
+      "Training Development",
+      "Learning & Development",
+      "Mentoring"
+    ],
+    "seniority": "junior",
+    "ats": "ashby",
+    "verifiedAt": "2026-12-16T05:05:50.779Z",
+    "scrapedAt": "2026-12-16T05:05:48.925Z",
+    "url": null,
+    "visibility": "teaser"
+  },
+  {
+    "id": "38ca3eb672bbde28",
+    "title": "Director of Engineering, Innovations",
+    "company": null,
+    "region": "APAC",
+    "salary": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [
+      "Team Leadership",
+      "Coaching"
+    ],
+    "seniority": "director",
+    "ats": "greenhouse",
+    "verifiedAt": "2026-12-16T05:08:45.044Z",
+    "scrapedAt": "2026-12-16T05:08:33.922Z",
+    "url": null,
+    "visibility": "teaser"
+  },
+  {
+    "id": "535043c661a889f4",
+    "title": "Technical Support Analyst",
+    "company": null,
+    "region": "APAC",
+    "salary": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [
+      "SQL",
+      "Python"
+    ],
+    "seniority": null,
+    "ats": "greenhouse",
+    "verifiedAt": "2026-12-16T06:02:44.452Z",
+    "scrapedAt": "2026-12-16T06:02:43.698Z",
+    "url": null,
+    "visibility": "teaser"
+  },
+  {
+    "id": "8468d1564c00159b",
+    "title": "Anthropic",
+    "company": null,
+    "region": "APAC",
+    "salary": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [
+      "Program Management",
+      "Buffalo",
+      "macOS",
+      "Claude",
+      "Executive Support"
+    ],
+    "seniority": null,
+    "ats": "greenhouse",
+    "verifiedAt": "2026-12-16T06:04:51.928Z",
+    "scrapedAt": "2026-12-16T06:04:51.283Z",
+    "url": null,
+    "visibility": "teaser"
+  },
+  {
+    "id": "dc2ee7d3c38abc1e",
+    "title": "Senior Salesforce Quality Engineer - India",
+    "company": null,
+    "region": "APAC",
+    "salary": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [
+      "Salesforce",
+      "JavaScript",
+      "Reporting",
+      "Postman",
+      "NetSuite",
+      "SQL",
+      "Mentoring",
+      "Documentation",
+      "Quality Assurance"
+    ],
+    "seniority": "senior",
+    "ats": "lever",
+    "verifiedAt": "2026-12-16T08:15:56.126Z",
+    "scrapedAt": "2026-12-16T08:15:52.466Z",
+    "url": null,
+    "visibility": "teaser"
+  },
+  {
+    "id": "3b25d4454907b9af",
+    "title": "Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent)",
+    "company": null,
+    "region": "APAC",
+    "salary": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [
+      "Tamil",
+      "Talent Acquisition",
+      "Candidate Sourcing",
+      "Google Sheets",
+      "Excel",
+      "Reporting",
+      "Outreach",
+      "Documentation"
+    ],
+    "seniority": "intern",
+    "ats": "lever",
+    "verifiedAt": "2026-12-16T08:16:00.380Z",
+    "scrapedAt": "2026-12-16T08:15:55.197Z",
+    "url": null,
+    "visibility": "teaser"
+  },
+  {
+    "id": "640bc6f79dab8d35",
+    "title": "Senior Salesforce Developer - India",
+    "company": null,
+    "region": "APAC",
+    "salary": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [
+      "Salesforce",
+      "NetSuite",
+      "Mentoring",
+      "Apex",
+      "REST",
+      "Data Quality",
+      "SOAP",
+      "Documentation"
+    ],
+    "seniority": "senior",
+    "ats": "lever",
+    "verifiedAt": "2026-12-16T08:15:58.312Z",
+    "scrapedAt": "2026-12-16T08:15:55.213Z",
+    "url": null,
+    "visibility": "teaser"
+  },
+  {
+    "id": "81d418dc89532415",
+    "title": "Senior Data Engineer (Remote, Full-Time) [AS359]",
+    "company": null,
+    "region": "APAC",
+    "salary": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [
+      "SQL",
+      "PostgreSQL",
+      "SQL Server",
+      "MySQL",
+      "Oracle",
+      "Python",
+      "Django",
+      "GitHub",
+      "GitHub Copilot",
+      "Claude",
+      "Cursor",
+      "Celery",
+      "Pandas",
+      "AWS",
+      "Polars",
+      "Azure",
+      "Data Quality",
+      "Notion"
+    ],
+    "seniority": "senior",
+    "ats": "lever",
+    "verifiedAt": "2026-12-16T08:16:02.518Z",
+    "scrapedAt": "2026-12-16T08:15:58.107Z",
+    "url": null,
+    "visibility": "teaser"
+  },
+  {
+    "id": "3c99afeab7e9a8dd",
+    "title": "Data Analyst Director ",
+    "company": null,
+    "region": "APAC",
+    "salary": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [
+      "Mandarin",
+      "Coaching",
+      "Business Intelligence",
+      "SQL",
+      "Python",
+      "Tableau",
+      "Reporting",
+      "Resource Allocation"
+    ],
+    "seniority": "director",
+    "ats": "greenhouse",
+    "verifiedAt": "2026-12-16T08:16:02.570Z",
+    "scrapedAt": "2026-12-16T08:15:59.829Z",
+    "url": null,
+    "visibility": "teaser"
+  },
+  {
+    "id": "1dda8eedc5a05003",
+    "title": "Investment Analyst",
+    "company": null,
+    "region": "APAC",
+    "salary": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [
+      "Product Marketing",
+      "Market Research",
+      "Vietnamese",
+      "Thai",
+      "Due Diligence",
+      "Close",
+      "Reporting",
+      "Documentation",
+      "Process Optimization",
+      "Fundraising"
+    ],
+    "seniority": "junior",
+    "ats": "ashby",
+    "verifiedAt": "2026-12-16T08:16:09.168Z",
+    "scrapedAt": "2026-12-16T08:16:07.146Z",
+    "url": null,
+    "visibility": "teaser"
+  },
+  {
+    "id": "eb5a7faf251cf559",
+    "title": "Associate Engineer - AI services",
+    "company": null,
+    "region": "APAC",
+    "salary": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [],
+    "seniority": null,
+    "ats": "greenhouse",
+    "verifiedAt": null,
+    "scrapedAt": "2026-12-16T11:00:24.287Z",
+    "url": null,
+    "visibility": "teaser"
+  },
+  {
+    "id": "511265637b3144f8",
+    "title": "Lead Software Development Engineer",
+    "company": null,
+    "region": "APAC",
+    "salary": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [
+      "Java",
+      "Go",
+      "Python",
+      "REST",
+      "Design Thinking"
+    ],
+    "seniority": "staff",
+    "ats": "greenhouse",
+    "verifiedAt": "2026-12-16T11:01:00.472Z",
+    "scrapedAt": "2026-12-16T11:00:45.212Z",
+    "url": null,
+    "visibility": "teaser"
+  },
+  {
+    "id": "0f711188d27a59aa",
+    "title": "Staff SDET",
+    "company": null,
+    "region": "APAC",
+    "salary": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [
+      "C++",
+      "Reporting",
+      "Java",
+      "Python",
+      "SQL"
+    ],
+    "seniority": "staff",
+    "ats": "greenhouse",
+    "verifiedAt": "2026-12-16T11:01:01.050Z",
+    "scrapedAt": "2026-12-16T11:00:51.520Z",
+    "url": null,
+    "visibility": "teaser"
+  },
+  {
+    "id": "e2492ba18ec1691f",
+    "title": "Strategic Regional Account Director - Indonesia/SEA",
+    "company": null,
+    "region": "APAC",
+    "salary": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [
+      "Prospecting",
+      "Product Marketing",
+      "Governance",
+      "Salesforce",
+      "Customer Engagement",
+      "CRM Management"
+    ],
+    "seniority": "director",
+    "ats": "lever",
+    "verifiedAt": "2026-12-16T11:25:23.542Z",
+    "scrapedAt": "2026-12-16T11:25:21.430Z",
+    "url": null,
+    "visibility": "teaser"
+  },
+  {
+    "id": "1a65e03762ddba22",
+    "title": "Ontologist [gn] | Actian Ontology Lab APAG",
+    "company": null,
+    "region": "APAC",
+    "salary": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [
+      "Documentation",
+      "Reporting",
+      "Python",
+      "Bootstrap",
+      "Customer Engagement"
+    ],
+    "seniority": null,
+    "ats": "lever",
+    "verifiedAt": "2026-12-16T11:25:23.345Z",
+    "scrapedAt": "2026-12-16T11:25:21.437Z",
+    "url": null,
+    "visibility": "teaser"
+  },
+  {
+    "id": "1b18c15a998bf633",
+    "title": "Global Sales Management Specialist",
+    "company": null,
+    "region": "APAC",
+    "salary": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [
+      "Business Development",
+      "CRM Management"
+    ],
+    "seniority": null,
+    "ats": "lever",
+    "verifiedAt": "2026-12-16T11:25:23.874Z",
+    "scrapedAt": "2026-12-16T11:25:22.079Z",
+    "url": null,
+    "visibility": "teaser"
+  },
+  {
+    "id": "18731dcef110df82",
+    "title": "Head of Korea Policy, Global Affairs",
+    "company": null,
+    "region": "APAC",
+    "salary": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [
+      "Public Speaking",
+      "Executive Support",
+      "Assembly",
+      "Governance",
+      "Procurement",
+      "Public Policy"
+    ],
+    "seniority": "director",
+    "ats": "ashby",
+    "verifiedAt": "2026-12-16T11:25:39.156Z",
+    "scrapedAt": "2026-12-16T11:25:35.521Z",
+    "url": null,
+    "visibility": "teaser"
+  },
+  {
+    "id": "6ec93bb0f6a69b17",
+    "title": "Senior Manager, Enterprise Sales (SEA)",
+    "company": null,
+    "region": "APAC",
+    "salary": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [
+      "Storytelling",
+      "Enterprise Sales",
+      "Team Management",
+      "Go",
+      "Close",
+      "Reporting"
+    ],
+    "seniority": "senior",
+    "ats": "ashby",
+    "verifiedAt": "2026-12-16T11:25:38.949Z",
+    "scrapedAt": "2026-12-16T11:25:36.386Z",
+    "url": null,
+    "visibility": "teaser"
+  },
+  {
+    "id": "0df49ebf08e4cd4c",
+    "title": "Senior/Staff Software Engineer, Infrastructure",
+    "company": null,
+    "region": "APAC",
+    "salary": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [
+      "Performance Management",
+      "Terraform"
+    ],
+    "seniority": "staff",
+    "ats": "greenhouse",
+    "verifiedAt": "2026-12-16T11:52:09.064Z",
+    "scrapedAt": "2026-12-16T11:52:08.389Z",
+    "url": null,
+    "visibility": "teaser"
+  },
+  {
+    "id": "a8c2e1e0151375f4",
+    "title": "Area Manager, Southeast Asia",
+    "company": "CAI",
+    "region": "APAC",
+    "salary": "",
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [
+      "Reporting",
+      "Performance Management",
+      "Staff Development",
+      "Budget Forecasting",
+      "Change Management",
+      "Business Development",
+      "Stakeholder Management",
+      "Documentation"
+    ],
+    "seniority": "principal",
+    "ats": "lever",
+    "verifiedAt": "2026-12-16T12:11:17.567Z",
+    "scrapedAt": "2026-12-16T12:11:16.823Z",
+    "url": "https://wagey.gg/jobs/a8c2e1e0151375f4-area-manager-southeast-asia-at-cai?ref=github",
+    "visibility": "full"
+  },
+  {
+    "id": "3e08fad5644dd416",
+    "title": "Senior Technical Lead",
+    "company": "Kore ai, Inc",
+    "region": "APAC",
+    "salary": "",
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [
+      "Helm",
+      "Terraform",
+      "Kustomize",
+      "Kubernetes",
+      "Crossplane",
+      "Python",
+      "GitLab CI",
+      "GitHub Actions",
+      "Linkerd",
+      "Istio",
+      "Full Stack",
+      "Google GKE",
+      "Go"
+    ],
+    "seniority": "staff",
+    "ats": "greenhouse",
+    "verifiedAt": "2026-12-16T12:11:55.056Z",
+    "scrapedAt": "2026-12-16T12:11:53.869Z",
+    "url": "https://wagey.gg/jobs/3e08fad5644dd416-senior-technical-lead-at-kore-ai-inc?ref=github",
+    "visibility": "full"
+  },
+  {
+    "id": "d6e9918fe59d67c7",
+    "title": "Team Lead, Plus, Customer Support , UK",
+    "company": "Tide",
+    "region": "APAC",
+    "salary": "",
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [
+      "Jira",
+      "Looker",
+      "Confluence",
+      "Coaching",
+      "Tide"
+    ],
+    "seniority": "staff",
+    "ats": "greenhouse",
+    "verifiedAt": null,
+    "scrapedAt": "2026-12-16T14:36:42.387Z",
+    "url": "https://wagey.gg/jobs/d6e9918fe59d67c7-team-lead-plus-customer-support-uk-at-tide?ref=github",
+    "visibility": "full"
+  },
+  {
+    "id": "1c6e77914570e66d",
+    "title": "Integration Engineer/ Tech Writer (APAC)",
+    "company": "aghanim",
+    "region": "APAC",
+    "salary": "",
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [
+      "Git",
+      "JavaScript",
+      "TypeScript",
+      "Documentation",
+      "Russian",
+      "REST",
+      "OpenAPI",
+      "Docusaurus",
+      "Markdown"
+    ],
+    "seniority": null,
+    "ats": "ashby",
+    "verifiedAt": "2026-12-16T14:36:45.978Z",
+    "scrapedAt": "2026-12-16T14:36:44.122Z",
+    "url": "https://wagey.gg/jobs/1c6e77914570e66d-integration-engineer-tech-writer-apac-at-aghanim?ref=github",
+    "visibility": "full"
+  },
+  {
+    "id": "0eec0531b2f5beac",
+    "title": "Territory Manager, APAC",
+    "company": "rescale",
+    "region": "APAC",
+    "salary": "",
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [
+      "Reporting",
+      "Account Management",
+      "Product Marketing",
+      "Customer Engagement",
+      "B2B",
+      "Procurement",
+      "Salesforce",
+      "Business Development",
+      "Pipeline Management",
+      "Outreach",
+      "SalesLoft",
+      "HubSpot",
+      "Marketo",
+      "LinkedIn Sales Navigator",
+      "Tableau",
+      "Prospecting"
+    ],
+    "seniority": "mid",
+    "ats": "ashby",
+    "verifiedAt": "2026-12-16T14:36:51.356Z",
+    "scrapedAt": "2026-12-16T14:36:49.696Z",
+    "url": "https://wagey.gg/jobs/0eec0531b2f5beac-territory-manager-apac-at-rescale?ref=github",
+    "visibility": "full"
+  },
+  {
+    "id": "a1223a8228729a3c",
+    "title": "SOC Analyst",
+    "company": "Coins.ph",
+    "region": "APAC",
+    "salary": "",
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [
+      "Reporting",
+      "REST",
+      "Bash",
+      "AWS",
+      "PowerShell"
+    ],
+    "seniority": "mid",
+    "ats": "lever",
+    "verifiedAt": "2026-12-16T14:48:23.738Z",
+    "scrapedAt": "2026-12-16T14:48:17.400Z",
+    "url": "https://wagey.gg/jobs/a1223a8228729a3c-soc-analyst-at-coins-ph?ref=github",
+    "visibility": "full"
+  },
+  {
+    "id": "0fcce52bbb6c7867",
+    "title": "Senior Manager – Financial Crime Strategy",
+    "company": "Nium",
+    "region": "APAC",
+    "salary": "$208k/year",
+    "salaryMin": 208000,
+    "salaryMax": 208000,
+    "skills": [
+      "Risk Assessment",
+      "Product Marketing",
+      "Digital Marketing",
+      "Governance",
+      "Reporting",
+      "Rails"
+    ],
+    "seniority": "senior",
+    "ats": "lever",
+    "verifiedAt": "2026-12-16T15:53:29.809Z",
+    "scrapedAt": "2026-12-16T15:53:28.869Z",
+    "url": "https://wagey.gg/jobs/0fcce52bbb6c7867-senior-manager-financial-crime-strategy-at-nium?ref=github",
+    "visibility": "full"
+  },
+  {
+    "id": "12b79428f0223d10",
+    "title": "Senior Systems Engineer",
+    "company": "Dijital Team",
+    "region": "APAC",
+    "salary": "$759k/year",
+    "salaryMin": 759200,
+    "salaryMax": 759200,
+    "skills": [
+      "Microsoft 365",
+      "Azure",
+      "Team Management",
+      "Microsoft Teams",
+      "Windows Server",
+      "PowerShell",
+      "Governance",
+      "Documentation",
+      "Mentoring",
+      "Change Management"
+    ],
+    "seniority": "senior",
+    "ats": "lever",
+    "verifiedAt": "2026-12-16T15:53:51.055Z",
+    "scrapedAt": "2026-12-16T15:53:49.651Z",
+    "url": "https://wagey.gg/jobs/12b79428f0223d10-senior-systems-engineer-at-dijital-team?ref=github",
+    "visibility": "full"
+  },
+  {
+    "id": "8cb14cf0fb66fff6",
+    "title": "Due Diligence & Project Development Manager, Indian",
+    "company": "Nebius",
+    "region": "APAC",
+    "salary": "",
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [
+      "Due Diligence",
+      "Prospecting",
+      "Risk Assessment",
+      "Cross-functional Collaboration",
+      "Fiber",
+      "Documentation",
+      "PMP"
+    ],
+    "seniority": "senior",
+    "ats": "greenhouse",
+    "verifiedAt": "2026-12-16T15:54:24.785Z",
+    "scrapedAt": "2026-12-16T15:54:23.847Z",
+    "url": "https://wagey.gg/jobs/8cb14cf0fb66fff6-due-diligence-project-development-manager-indian-at-nebius?ref=github",
+    "visibility": "full"
+  },
+  {
+    "id": "382af2e1f4d9fd87",
+    "title": "D365 F&O Lead Finance Solution Architect",
+    "company": "Emma – The Sleep Company",
+    "region": "APAC",
+    "salary": "",
+    "salaryMin": null,
+    "salaryMax": null,
+    "skills": [
+      "Accounts Receivable",
+      "Documentation",
+      "Team Leadership",
+      "Supply Chain Management",
+      "Accounts Payable",
+      "Reporting",
+      "Financial Reporting",
+      "Coaching",
+      "Release Management",
+      "Governance"
+    ],
+    "seniority": "principal",
+    "ats": "lever",
+    "verifiedAt": "2026-12-16T15:54:38.914Z",
+    "scrapedAt": "2026-12-16T15:54:38.087Z",
+    "url": "https://wagey.gg/jobs/382af2e1f4d9fd87-d365-f-o-lead-finance-solution-architect-at-emma-the-sleep-company?ref=github",
     "visibility": "full"
   }
 ]
